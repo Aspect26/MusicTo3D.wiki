@@ -36,3 +36,5 @@ apt-get install ffmpeg
 1. Clone / Download the source from [GitHub](https://github.com/Aspect26/MusicTo3D "Plugin's GitHub page")
 2. Open Blender, and go to File -> User Preferences -> Add-ons -> Install Add-on from File... 
 3. Choose the plugin's source (main.py)
+
+![](https://snag.gy/zWBpH6.jpg)
